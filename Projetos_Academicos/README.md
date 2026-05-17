@@ -1,19 +1,20 @@
-# 🛡️ portfolioHUB
+# 📚 Projetos Acadêmicos e Formação Complementar
 
-Bem-vindo ao meu repositório central! Aqui documento minha jornada acadêmica e profissional, com foco no desenvolvimento de software seguro, infraestrutura de redes e análise de dados.
+Este diretório é dedicado à documentação de trabalhos acadêmicos, ensaios teóricos e relatórios desenvolvidos ao longo da graduação, demonstrando competências em escrita científica, análise crítica e fundamentação ética.
 
-## 📂 Estrutura do Repositório
+## 📝 Projeto em Destaque: Relatório de Sistematização (Ética, Cidadania e Sociedade)
 
-Este repositório está organizado nas seguintes seções:
+* **Arquivo:** `Sistematização_Marcio_Júnior.pdf`
+* **Contexto:** Produção acadêmica voltada para a análise de dinâmicas sociais, responsabilidade individual e estruturas de poder.
 
-* **`/Projetos_Academicos`**: Aplicações desenvolvidas em Java com foco em Princípios SOLID e Clean Architecture.
-* **`/Infraestrutura_e_Seguranca`**: Simulações de roteamento e segmentação de redes criadas no Cisco Packet Tracer.
-* **`/Projetos_Profissionais`**: Documentação de painéis interativos de Business Intelligence (Power BI) desenvolvidos para otimização de métricas estratégicas.
+### 🔍 Temas e Conceitos Abordados
 
-## 💻 Tecnologias e Ferramentas
-* **Segurança e Redes:** Princípios de Cibersegurança, Cisco Packet Tracer.
-* **Desenvolvimento:** Java, Modelagem UML, Orientação a Objetos.
-* **Dados:** Power BI.
+O relatório desenvolve análises estruturadas sobre quatro eixos fundamentais:
 
-## 🤝 Contato e Integração
-Para saber mais sobre minha trajetória profissional, conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/marciosj%C3%BAnior/).
+1. **Impacto da Mídia e Alienação:** Discussão sobre o fluxo acelerado de estímulos na sociedade de consumo, conectando a fragmentação da atenção aos conceitos de *Alienação* em Karl Marx e de *Autonomia/Liberdade* em Jean-Paul Sartre.
+2. **Políticas Públicas e Exclusão Social:** Análise dos fatores estruturais que envolvem a população em situação de rua no Brasil e o papel de políticas de inclusão e direitos humanos, como o Sistema Único de Saúde (SUS).
+3. **Ética no Cotidiano:** Reflexão sobre a ética como bússola para tomadas de decisão coletivas e fortalecimento da democracia.
+4. **Responsabilidade Política:** Análise do sujeito ativo e o impacto coletivo de escolhas individuais no ambiente social e político.
+
+### 🛡️ Relevância no Perfil Profissional
+O desenvolvimento de soluções tecnológicas e de segurança exige uma sólida compreensão dos impactos sociais e éticos. Este projeto evidencia a capacidade de avaliar cenários complexos além do código, garantindo uma visão holística sobre conformidade, privacidade e responsabilidade civil na tecnologia.
