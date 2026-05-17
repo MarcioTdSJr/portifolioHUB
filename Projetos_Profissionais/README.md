@@ -1,26 +1,16 @@
-# 📊 Dashboard de Inteligência de Mercado (Exemplo)
+# 📊 Inteligência de Dados e Business Intelligence
 
-Este projeto consiste em um painel estratégico desenvolvido para analisar métricas complexas de desempenho, otimização de vendas e comportamento de mercado.
+Este diretório concentra a documentação e os modelos de visualização de dados desenvolvidos no Microsoft Power BI durante a minha experiência profissional.
 
-## 📸 Visualização do Dashboard
+## 📈 Projeto em Destaque: Dashboard D11
+* **Arquivo Base:** `D11.pbix`
+* **Tecnologia:** Microsoft Power BI / DAX / Power Query (M)
 
-![Página Principal](images/print_pagina_1.png)
-*Legenda: Tela principal focada em KPIs de faturamento e margem de lucro.*
+### 🎯 Resumo Técnico
+Este ficheiro `.pbix` encapsula um modelo de Inteligência de Negócios completo. Durante o desenvolvimento, o foco principal incidiu sobre:
+1. **Modelagem de Dados (ETL):** Tratamento e padronização da base de dados bruta para criação de um modelo relacional eficiente.
+2. **Cálculos Avançados:** Uso da linguagem DAX (Data Analysis Expressions) para criar medidas complexas e KPIs estratégicos que não estavam disponíveis nos dados brutos.
+3. **UX/UI para Decisão:** Construção de painéis interativos e segmentações dinâmicas que permitem aos gestores uma análise fluida e direcionada ao problema.
 
-![Página de Detalhes](images/print_pagina_2.png)
-*Legenda: Análise granular de performance por região e categoria.*
-
-## 🛠️ Etapas de Desenvolvimento
-
-1. **ETL (Extração, Transformação e Carga):**
-   * Conexão com bases de dados via Excel/SQL.
-   * Limpeza de dados, tratamento de valores nulos e tipagem de colunas utilizando o **Power Query** (M Language).
-2. **Modelagem de Dados:**
-   * Construção de um modelo dimensional utilizando a arquitetura **Star Schema** (Tabelas Fato e Dimensão).
-   * Criação de uma tabela de calendário (`dCalendario`) robusta para análises de inteligência temporal.
-3. **Cálculos e Métricas (DAX):**
-   * Criação de medidas para cálculo de acumulados anuais (YTD), crescimento ano a ano (YoY %) e médias móveis.
-
-## 🚀 Principais Insights Gerados
-* Identificação de uma sazonalidade de queda de 15% nas vendas no terceiro trimestre.
-* Descoberta de que 30% das filiais concentravam 70% da margem de lucro operacional.
+### 💡 Ligação à Cibersegurança
+A capacidade de tratar, correlacionar e visualizar grandes volumes de dados (como demonstrado neste projeto) é diretamente aplicável na construção de **Painéis de Monitorização de Ameaças (SOC)**, traduzindo logs complexos de rede em informação visual para decisões rápidas de segurança.
